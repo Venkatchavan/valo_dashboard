@@ -1,0 +1,54 @@
+# Python Requirements for Valorant Esports Dashboard
+# ================================================
+# Install with: pip install -r requirements.txt
+
+# Core Data Processing
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Web Scraping
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+html5lib>=1.1
+selenium>=4.8.0
+
+# Scheduling and Automation
+schedule>=1.2.0
+python-crontab>=2.6.0
+
+# Data Storage and Export
+openpyxl>=3.0.0
+xlsxwriter>=3.0.0
+
+# Date and Time Handling
+python-dateutil>=2.8.0
+pytz>=2022.0
+
+# Logging and Monitoring
+coloredlogs>=15.0
+
+# Email Notifications
+secure-smtplib>=0.1.1
+
+# Error Handling and Retries
+tenacity>=8.0.0
+urllib3>=1.26.0
+
+# Optional: Advanced Analytics
+scikit-learn>=1.1.0  # For trend analysis and predictions
+matplotlib>=3.5.0     # For data visualization during development
+seaborn>=0.11.0      # For statistical plotting
+
+# Optional: API Integration
+pyodbc>=4.0.32       # For SQL Server connections
+mysql-connector-python>=8.0.0  # For MySQL connections
+
+# Development and Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0        # Code formatting
+flake8>=5.0.0        # Code linting
+
+# Web Driver Management
+webdriver-manager>=3.8.0  # Automatic Chrome driver management

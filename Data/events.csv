@@ -1,0 +1,6 @@
+EventID,EventName,EventType,EventDate,URL
+event_1,VCT 2025 Stage 1,Stage 1,2025-02-01,https://www.vlr.gg/event/6858/vct-2025-stage-1
+event_2,VCT 2025 Masters Madrid,Masters,2025-03-20,https://www.vlr.gg/event/8905/vct-2025-masters-madrid
+event_3,VCT 2025 Stage 2,Stage 2,2025-05-01,https://www.vlr.gg/event/6678/vct-2025-stage-2
+event_4,VCT 2025 Masters Toronto,Masters,2025-06-10,https://www.vlr.gg/event/5280/vct-2025-masters-toronto
+event_5,VCT 2025 Champions,Champions,2025-08-10,https://www.vlr.gg/event/6428/vct-2025-champions

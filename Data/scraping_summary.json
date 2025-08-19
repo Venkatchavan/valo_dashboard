@@ -1,0 +1,17 @@
+{
+  "ScrapingDate": "2025-08-19 14:06:31",
+  "EventsScraped": 3,
+  "TeamsScraped": 0,
+  "PlayersScraped": 0,
+  "MatchesScraped": 1,
+  "AgentsTracked": 0,
+  "MapsTracked": 0,
+  "DataFiles": [
+    "events.csv",
+    "teams.csv",
+    "players.csv",
+    "matches.csv",
+    "agent_meta.csv",
+    "map_meta.csv"
+  ]
+}

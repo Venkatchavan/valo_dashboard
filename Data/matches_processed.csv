@@ -1,0 +1,168 @@
+MatchID,Team1,Team2,Team1Score,Team2Score,Winner,EventName,EventType,MatchDate,TotalMaps,MatchURL,ScoreDifference,IsCloseMatch,Year,Month,Quarter,MatchType,LastUpdated
+VCT_2025_Stage_1_1,EDward Gaming,FunPlus Phoenix,1,3,FunPlus Phoenix,VCT 2025 Stage 1,Stage 1,2025-02-08,4,https://www.vlr.gg/match/83358/edward-gaming-vs-funplus-phoenix,2,False,2025,2,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_2,Paper Rex,Team Secret,0,2,Team Secret,VCT 2025 Stage 1,Stage 1,2025-03-12,2,https://www.vlr.gg/match/11648/paper-rex-vs-team-secret,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_3,JDG,Trace Esports,1,3,Trace Esports,VCT 2025 Stage 1,Stage 1,2025-04-03,4,https://www.vlr.gg/match/76186/jdg-vs-trace-esports,2,False,2025,4,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_4,FunPlus Phoenix,JDG,0,3,JDG,VCT 2025 Stage 1,Stage 1,2025-02-03,3,https://www.vlr.gg/match/45194/funplus-phoenix-vs-jdg,3,False,2025,2,1,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_1_5,Evil Geniuses,Loud,2,3,Loud,VCT 2025 Stage 1,Stage 1,2025-04-07,5,https://www.vlr.gg/match/98052/evil-geniuses-vs-loud,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_6,KOI,BBL Esports,1,2,BBL Esports,VCT 2025 Stage 1,Stage 1,2025-03-13,3,https://www.vlr.gg/match/16748/koi-vs-bbl-esports,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_7,Gen.G,T1,2,3,T1,VCT 2025 Stage 1,Stage 1,2025-03-15,5,https://www.vlr.gg/match/52734/gen.g-vs-t1,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_8,NAVI,Team Vitality,1,2,Team Vitality,VCT 2025 Stage 1,Stage 1,2025-03-22,3,https://www.vlr.gg/match/57689/navi-vs-team-vitality,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_9,Nova Esports,Trace Esports,0,2,Trace Esports,VCT 2025 Stage 1,Stage 1,2025-03-14,2,https://www.vlr.gg/match/40171/nova-esports-vs-trace-esports,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_10,Tyloo,Nova Esports,2,3,Nova Esports,VCT 2025 Stage 1,Stage 1,2025-03-13,5,https://www.vlr.gg/match/74373/tyloo-vs-nova-esports,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_11,Global Esports,T1,2,3,T1,VCT 2025 Stage 1,Stage 1,2025-03-14,5,https://www.vlr.gg/match/78860/global-esports-vs-t1,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_12,NAVI,Team Heretics,1,3,Team Heretics,VCT 2025 Stage 1,Stage 1,2025-02-26,4,https://www.vlr.gg/match/85355/navi-vs-team-heretics,2,False,2025,2,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_13,EDward Gaming,FunPlus Phoenix,2,1,EDward Gaming,VCT 2025 Stage 1,Stage 1,2025-04-08,3,https://www.vlr.gg/match/89486/edward-gaming-vs-funplus-phoenix,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_14,NAVI,KOI,1,2,KOI,VCT 2025 Stage 1,Stage 1,2025-02-10,3,https://www.vlr.gg/match/35081/navi-vs-koi,1,True,2025,2,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_15,NRG,100 Thieves,3,2,NRG,VCT 2025 Stage 1,Stage 1,2025-03-25,5,https://www.vlr.gg/match/57999/nrg-vs-100-thieves,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_16,FNATIC,KOI,1,2,KOI,VCT 2025 Stage 1,Stage 1,2025-02-11,3,https://www.vlr.gg/match/21757/fnatic-vs-koi,1,True,2025,2,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_17,JDG,FunPlus Phoenix,1,3,FunPlus Phoenix,VCT 2025 Stage 1,Stage 1,2025-02-15,4,https://www.vlr.gg/match/68027/jdg-vs-funplus-phoenix,2,False,2025,2,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_18,Global Esports,Talon Esports,1,2,Talon Esports,VCT 2025 Stage 1,Stage 1,2025-02-27,3,https://www.vlr.gg/match/42337/global-esports-vs-talon-esports,1,True,2025,2,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_19,Tyloo,Trace Esports,2,1,Tyloo,VCT 2025 Stage 1,Stage 1,2025-02-25,3,https://www.vlr.gg/match/23965/tyloo-vs-trace-esports,1,True,2025,2,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_20,Team Heretics,BBL Esports,1,2,BBL Esports,VCT 2025 Stage 1,Stage 1,2025-04-07,3,https://www.vlr.gg/match/27178/team-heretics-vs-bbl-esports,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_21,FunPlus Phoenix,Nova Esports,1,3,Nova Esports,VCT 2025 Stage 1,Stage 1,2025-03-14,4,https://www.vlr.gg/match/74689/funplus-phoenix-vs-nova-esports,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_22,Team Vitality,FNATIC,2,3,FNATIC,VCT 2025 Stage 1,Stage 1,2025-02-09,5,https://www.vlr.gg/match/48531/team-vitality-vs-fnatic,1,True,2025,2,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_23,Tyloo,Trace Esports,0,3,Trace Esports,VCT 2025 Stage 1,Stage 1,2025-04-12,3,https://www.vlr.gg/match/15953/tyloo-vs-trace-esports,3,False,2025,4,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_1_24,Paper Rex,T1,1,2,T1,VCT 2025 Stage 1,Stage 1,2025-02-11,3,https://www.vlr.gg/match/19370/paper-rex-vs-t1,1,True,2025,2,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_25,Gen.G,Global Esports,1,2,Global Esports,VCT 2025 Stage 1,Stage 1,2025-03-30,3,https://www.vlr.gg/match/37165/gen.g-vs-global-esports,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_26,KOI,NAVI,3,1,KOI,VCT 2025 Stage 1,Stage 1,2025-03-16,4,https://www.vlr.gg/match/68576/koi-vs-navi,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_27,Talon Esports,DRX,0,2,DRX,VCT 2025 Stage 1,Stage 1,2025-03-14,2,https://www.vlr.gg/match/66027/talon-esports-vs-drx,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_28,Paper Rex,Gen.G,0,2,Gen.G,VCT 2025 Stage 1,Stage 1,2025-04-14,2,https://www.vlr.gg/match/97635/paper-rex-vs-gen.g,2,False,2025,4,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_29,Loud,100 Thieves,0,2,100 Thieves,VCT 2025 Stage 1,Stage 1,2025-03-29,2,https://www.vlr.gg/match/91674/loud-vs-100-thieves,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_30,Gen.G,Team Secret,3,0,Gen.G,VCT 2025 Stage 1,Stage 1,2025-03-09,3,https://www.vlr.gg/match/49344/gen.g-vs-team-secret,3,False,2025,3,1,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_1_31,Nova Esports,JDG,2,1,Nova Esports,VCT 2025 Stage 1,Stage 1,2025-03-15,3,https://www.vlr.gg/match/76449/nova-esports-vs-jdg,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_32,KOI,Team Vitality,2,1,KOI,VCT 2025 Stage 1,Stage 1,2025-03-17,3,https://www.vlr.gg/match/14548/koi-vs-team-vitality,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_33,Team Secret,DRX,1,2,DRX,VCT 2025 Stage 1,Stage 1,2025-02-07,3,https://www.vlr.gg/match/83516/team-secret-vs-drx,1,True,2025,2,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_34,Team Secret,Gen.G,2,1,Team Secret,VCT 2025 Stage 1,Stage 1,2025-03-25,3,https://www.vlr.gg/match/78045/team-secret-vs-gen.g,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_35,Sentinels,Cloud9,1,2,Cloud9,VCT 2025 Stage 1,Stage 1,2025-04-13,3,https://www.vlr.gg/match/90961/sentinels-vs-cloud9,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_36,EDward Gaming,Bilibili Gaming,2,0,EDward Gaming,VCT 2025 Stage 1,Stage 1,2025-03-22,2,https://www.vlr.gg/match/98464/edward-gaming-vs-bilibili-gaming,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_37,KOI,Team Heretics,0,3,Team Heretics,VCT 2025 Stage 1,Stage 1,2025-04-09,3,https://www.vlr.gg/match/91844/koi-vs-team-heretics,3,False,2025,4,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_1_38,Tyloo,Bilibili Gaming,1,3,Bilibili Gaming,VCT 2025 Stage 1,Stage 1,2025-04-08,4,https://www.vlr.gg/match/32140/tyloo-vs-bilibili-gaming,2,False,2025,4,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_39,Talon Esports,Gen.G,1,2,Gen.G,VCT 2025 Stage 1,Stage 1,2025-03-26,3,https://www.vlr.gg/match/63314/talon-esports-vs-gen.g,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_40,FNATIC,FUT Esports,0,2,FUT Esports,VCT 2025 Stage 1,Stage 1,2025-02-11,2,https://www.vlr.gg/match/60815/fnatic-vs-fut-esports,2,False,2025,2,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_1_41,Evil Geniuses,NRG,0,3,NRG,VCT 2025 Stage 1,Stage 1,2025-03-29,3,https://www.vlr.gg/match/47224/evil-geniuses-vs-nrg,3,False,2025,3,1,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_1,T1,Tyloo,3,0,T1,VCT 2025 Masters Madrid,Masters,2025-03-23,3,https://www.vlr.gg/match/25757/t1-vs-tyloo,3,False,2025,3,1,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_2,Team Heretics,JDG,2,3,JDG,VCT 2025 Masters Madrid,Masters,2025-03-30,5,https://www.vlr.gg/match/70512/team-heretics-vs-jdg,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_3,Leviatán,KOI,2,3,KOI,VCT 2025 Masters Madrid,Masters,2025-04-04,5,https://www.vlr.gg/match/27419/leviatán-vs-koi,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_4,100 Thieves,T1,0,2,T1,VCT 2025 Masters Madrid,Masters,2025-03-28,2,https://www.vlr.gg/match/20296/100-thieves-vs-t1,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_5,DRX,FNATIC,2,3,FNATIC,VCT 2025 Masters Madrid,Masters,2025-03-23,5,https://www.vlr.gg/match/45443/drx-vs-fnatic,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_6,EDward Gaming,Gen.G,1,2,Gen.G,VCT 2025 Masters Madrid,Masters,2025-03-30,3,https://www.vlr.gg/match/15462/edward-gaming-vs-gen.g,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_7,T1,Sentinels,1,3,Sentinels,VCT 2025 Masters Madrid,Masters,2025-04-04,4,https://www.vlr.gg/match/59006/t1-vs-sentinels,2,False,2025,4,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_8,Loud,FunPlus Phoenix,1,2,FunPlus Phoenix,VCT 2025 Masters Madrid,Masters,2025-04-04,3,https://www.vlr.gg/match/66694/loud-vs-funplus-phoenix,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_9,Sentinels,Leviatán,1,3,Leviatán,VCT 2025 Masters Madrid,Masters,2025-04-01,4,https://www.vlr.gg/match/31802/sentinels-vs-leviatán,2,False,2025,4,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_10,100 Thieves,Tyloo,1,2,Tyloo,VCT 2025 Masters Madrid,Masters,2025-03-22,3,https://www.vlr.gg/match/94920/100-thieves-vs-tyloo,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_11,NAVI,EDward Gaming,1,2,EDward Gaming,VCT 2025 Masters Madrid,Masters,2025-03-24,3,https://www.vlr.gg/match/27482/navi-vs-edward-gaming,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_12,Tyloo,DRX,2,0,Tyloo,VCT 2025 Masters Madrid,Masters,2025-03-20,2,https://www.vlr.gg/match/27057/tyloo-vs-drx,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_13,Cloud9,NRG,1,3,NRG,VCT 2025 Masters Madrid,Masters,2025-03-26,4,https://www.vlr.gg/match/96486/cloud9-vs-nrg,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_14,EDward Gaming,DRX,3,0,EDward Gaming,VCT 2025 Masters Madrid,Masters,2025-03-25,3,https://www.vlr.gg/match/90313/edward-gaming-vs-drx,3,False,2025,3,1,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_15,Evil Geniuses,Paper Rex,0,2,Paper Rex,VCT 2025 Masters Madrid,Masters,2025-03-20,2,https://www.vlr.gg/match/95265/evil-geniuses-vs-paper-rex,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_16,BBL Esports,Team Vitality,1,2,Team Vitality,VCT 2025 Masters Madrid,Masters,2025-04-04,3,https://www.vlr.gg/match/48104/bbl-esports-vs-team-vitality,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_17,Loud,T1,2,1,Loud,VCT 2025 Masters Madrid,Masters,2025-04-03,3,https://www.vlr.gg/match/94556/loud-vs-t1,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_18,Gen.G,Cloud9,1,2,Cloud9,VCT 2025 Masters Madrid,Masters,2025-04-04,3,https://www.vlr.gg/match/46338/gen.g-vs-cloud9,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_19,FUT Esports,Nova Esports,2,0,FUT Esports,VCT 2025 Masters Madrid,Masters,2025-04-05,2,https://www.vlr.gg/match/50517/fut-esports-vs-nova-esports,2,False,2025,4,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_20,Cloud9,100 Thieves,1,2,100 Thieves,VCT 2025 Masters Madrid,Masters,2025-03-22,3,https://www.vlr.gg/match/65947/cloud9-vs-100-thieves,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_21,100 Thieves,FUT Esports,3,0,100 Thieves,VCT 2025 Masters Madrid,Masters,2025-04-04,3,https://www.vlr.gg/match/58831/100-thieves-vs-fut-esports,3,False,2025,4,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_22,Leviatán,Nova Esports,1,3,Nova Esports,VCT 2025 Masters Madrid,Masters,2025-03-24,4,https://www.vlr.gg/match/70063/leviatán-vs-nova-esports,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_23,FNATIC,KOI,1,2,KOI,VCT 2025 Masters Madrid,Masters,2025-04-04,3,https://www.vlr.gg/match/64323/fnatic-vs-koi,1,True,2025,4,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_24,Loud,Paper Rex,3,0,Loud,VCT 2025 Masters Madrid,Masters,2025-03-27,3,https://www.vlr.gg/match/75548/loud-vs-paper-rex,3,False,2025,3,1,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_25,NRG,NAVI,3,2,NRG,VCT 2025 Masters Madrid,Masters,2025-03-22,5,https://www.vlr.gg/match/11730/nrg-vs-navi,1,True,2025,3,1,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Madrid_26,Leviatán,Tyloo,1,3,Tyloo,VCT 2025 Masters Madrid,Masters,2025-03-31,4,https://www.vlr.gg/match/35963/leviatán-vs-tyloo,2,False,2025,3,1,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_1,NAVI,Team Heretics,0,2,Team Heretics,VCT 2025 Stage 2,Stage 2,2025-05-05,2,https://www.vlr.gg/match/12125/navi-vs-team-heretics,2,False,2025,5,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_2,T1,Team Secret,0,2,Team Secret,VCT 2025 Stage 2,Stage 2,2025-05-04,2,https://www.vlr.gg/match/82814/t1-vs-team-secret,2,False,2025,5,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_3,T1,DRX,2,1,T1,VCT 2025 Stage 2,Stage 2,2025-06-27,3,https://www.vlr.gg/match/33764/t1-vs-drx,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_4,Loud,NRG,0,2,NRG,VCT 2025 Stage 2,Stage 2,2025-07-01,2,https://www.vlr.gg/match/34449/loud-vs-nrg,2,False,2025,7,3,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_5,Bilibili Gaming,Trace Esports,0,2,Trace Esports,VCT 2025 Stage 2,Stage 2,2025-05-15,2,https://www.vlr.gg/match/97288/bilibili-gaming-vs-trace-esports,2,False,2025,5,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_6,Sentinels,NRG,0,2,NRG,VCT 2025 Stage 2,Stage 2,2025-05-10,2,https://www.vlr.gg/match/94174/sentinels-vs-nrg,2,False,2025,5,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_7,Tyloo,FunPlus Phoenix,3,2,Tyloo,VCT 2025 Stage 2,Stage 2,2025-06-03,5,https://www.vlr.gg/match/28829/tyloo-vs-funplus-phoenix,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_8,EDward Gaming,JDG,0,2,JDG,VCT 2025 Stage 2,Stage 2,2025-06-28,2,https://www.vlr.gg/match/12309/edward-gaming-vs-jdg,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_9,Evil Geniuses,Loud,2,1,Evil Geniuses,VCT 2025 Stage 2,Stage 2,2025-06-03,3,https://www.vlr.gg/match/19861/evil-geniuses-vs-loud,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_10,Trace Esports,Nova Esports,1,2,Nova Esports,VCT 2025 Stage 2,Stage 2,2025-05-20,3,https://www.vlr.gg/match/45529/trace-esports-vs-nova-esports,1,True,2025,5,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_11,Nova Esports,FunPlus Phoenix,0,2,FunPlus Phoenix,VCT 2025 Stage 2,Stage 2,2025-05-30,2,https://www.vlr.gg/match/10517/nova-esports-vs-funplus-phoenix,2,False,2025,5,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_12,Loud,Cloud9,0,3,Cloud9,VCT 2025 Stage 2,Stage 2,2025-06-07,3,https://www.vlr.gg/match/67880/loud-vs-cloud9,3,False,2025,6,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_13,Bilibili Gaming,JDG,1,3,JDG,VCT 2025 Stage 2,Stage 2,2025-06-16,4,https://www.vlr.gg/match/45277/bilibili-gaming-vs-jdg,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_14,Team Heretics,KOI,0,2,KOI,VCT 2025 Stage 2,Stage 2,2025-05-05,2,https://www.vlr.gg/match/34179/team-heretics-vs-koi,2,False,2025,5,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_15,Team Heretics,BBL Esports,0,2,BBL Esports,VCT 2025 Stage 2,Stage 2,2025-06-08,2,https://www.vlr.gg/match/50519/team-heretics-vs-bbl-esports,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_16,NRG,Loud,1,2,Loud,VCT 2025 Stage 2,Stage 2,2025-07-04,3,https://www.vlr.gg/match/73898/nrg-vs-loud,1,True,2025,7,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_17,NRG,Leviatán,0,2,Leviatán,VCT 2025 Stage 2,Stage 2,2025-06-17,2,https://www.vlr.gg/match/18303/nrg-vs-leviatán,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_18,Tyloo,Trace Esports,1,2,Trace Esports,VCT 2025 Stage 2,Stage 2,2025-06-04,3,https://www.vlr.gg/match/56133/tyloo-vs-trace-esports,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_19,Team Heretics,FUT Esports,0,2,FUT Esports,VCT 2025 Stage 2,Stage 2,2025-06-16,2,https://www.vlr.gg/match/89751/team-heretics-vs-fut-esports,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_20,Team Heretics,FNATIC,0,3,FNATIC,VCT 2025 Stage 2,Stage 2,2025-07-05,3,https://www.vlr.gg/match/85353/team-heretics-vs-fnatic,3,False,2025,7,3,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_21,Talon Esports,Gen.G,1,3,Gen.G,VCT 2025 Stage 2,Stage 2,2025-07-04,4,https://www.vlr.gg/match/66068/talon-esports-vs-gen.g,2,False,2025,7,3,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_22,Leviatán,Evil Geniuses,2,3,Evil Geniuses,VCT 2025 Stage 2,Stage 2,2025-05-05,5,https://www.vlr.gg/match/80440/leviatán-vs-evil-geniuses,1,True,2025,5,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_23,NRG,Loud,1,2,Loud,VCT 2025 Stage 2,Stage 2,2025-05-20,3,https://www.vlr.gg/match/68897/nrg-vs-loud,1,True,2025,5,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_24,Talon Esports,Gen.G,2,0,Talon Esports,VCT 2025 Stage 2,Stage 2,2025-07-08,2,https://www.vlr.gg/match/25360/talon-esports-vs-gen.g,2,False,2025,7,3,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_25,T1,Team Secret,1,3,Team Secret,VCT 2025 Stage 2,Stage 2,2025-06-24,4,https://www.vlr.gg/match/56517/t1-vs-team-secret,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_26,Bilibili Gaming,JDG,1,2,JDG,VCT 2025 Stage 2,Stage 2,2025-06-22,3,https://www.vlr.gg/match/40021/bilibili-gaming-vs-jdg,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_27,Global Esports,DRX,1,2,DRX,VCT 2025 Stage 2,Stage 2,2025-06-04,3,https://www.vlr.gg/match/46024/global-esports-vs-drx,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_28,NRG,Sentinels,0,2,Sentinels,VCT 2025 Stage 2,Stage 2,2025-05-10,2,https://www.vlr.gg/match/59324/nrg-vs-sentinels,2,False,2025,5,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_29,Leviatán,100 Thieves,0,3,100 Thieves,VCT 2025 Stage 2,Stage 2,2025-05-26,3,https://www.vlr.gg/match/12285/leviatán-vs-100-thieves,3,False,2025,5,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_30,FunPlus Phoenix,Bilibili Gaming,1,3,Bilibili Gaming,VCT 2025 Stage 2,Stage 2,2025-06-17,4,https://www.vlr.gg/match/71008/funplus-phoenix-vs-bilibili-gaming,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_31,100 Thieves,Leviatán,0,2,Leviatán,VCT 2025 Stage 2,Stage 2,2025-06-12,2,https://www.vlr.gg/match/64395/100-thieves-vs-leviatán,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_32,Sentinels,Cloud9,0,3,Cloud9,VCT 2025 Stage 2,Stage 2,2025-06-10,3,https://www.vlr.gg/match/39009/sentinels-vs-cloud9,3,False,2025,6,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_33,NRG,Loud,3,0,NRG,VCT 2025 Stage 2,Stage 2,2025-05-11,3,https://www.vlr.gg/match/64360/nrg-vs-loud,3,False,2025,5,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_34,JDG,Nova Esports,1,3,Nova Esports,VCT 2025 Stage 2,Stage 2,2025-06-14,4,https://www.vlr.gg/match/28190/jdg-vs-nova-esports,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_35,Global Esports,T1,1,3,T1,VCT 2025 Stage 2,Stage 2,2025-06-19,4,https://www.vlr.gg/match/84291/global-esports-vs-t1,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_36,Cloud9,100 Thieves,0,3,100 Thieves,VCT 2025 Stage 2,Stage 2,2025-06-10,3,https://www.vlr.gg/match/32246/cloud9-vs-100-thieves,3,False,2025,6,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_37,Tyloo,FunPlus Phoenix,0,3,FunPlus Phoenix,VCT 2025 Stage 2,Stage 2,2025-05-29,3,https://www.vlr.gg/match/60748/tyloo-vs-funplus-phoenix,3,False,2025,5,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_38,Team Vitality,Team Heretics,0,3,Team Heretics,VCT 2025 Stage 2,Stage 2,2025-07-10,3,https://www.vlr.gg/match/58008/team-vitality-vs-team-heretics,3,False,2025,7,3,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_39,FunPlus Phoenix,Nova Esports,1,2,Nova Esports,VCT 2025 Stage 2,Stage 2,2025-06-08,3,https://www.vlr.gg/match/29612/funplus-phoenix-vs-nova-esports,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_40,Team Vitality,Team Heretics,2,0,Team Vitality,VCT 2025 Stage 2,Stage 2,2025-06-03,2,https://www.vlr.gg/match/24051/team-vitality-vs-team-heretics,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_41,Sentinels,100 Thieves,2,3,100 Thieves,VCT 2025 Stage 2,Stage 2,2025-07-09,5,https://www.vlr.gg/match/67919/sentinels-vs-100-thieves,1,True,2025,7,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_42,T1,Global Esports,2,3,Global Esports,VCT 2025 Stage 2,Stage 2,2025-07-08,5,https://www.vlr.gg/match/62380/t1-vs-global-esports,1,True,2025,7,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_43,Evil Geniuses,Leviatán,1,2,Leviatán,VCT 2025 Stage 2,Stage 2,2025-06-10,3,https://www.vlr.gg/match/56781/evil-geniuses-vs-leviatán,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_44,Team Heretics,FUT Esports,2,0,Team Heretics,VCT 2025 Stage 2,Stage 2,2025-06-23,2,https://www.vlr.gg/match/17573/team-heretics-vs-fut-esports,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_45,Global Esports,T1,1,2,T1,VCT 2025 Stage 2,Stage 2,2025-05-31,3,https://www.vlr.gg/match/36113/global-esports-vs-t1,1,True,2025,5,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_46,Talon Esports,T1,1,3,T1,VCT 2025 Stage 2,Stage 2,2025-06-26,4,https://www.vlr.gg/match/64440/talon-esports-vs-t1,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_47,EDward Gaming,Tyloo,0,3,Tyloo,VCT 2025 Stage 2,Stage 2,2025-05-05,3,https://www.vlr.gg/match/20521/edward-gaming-vs-tyloo,3,False,2025,5,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Stage_2_48,FunPlus Phoenix,Nova Esports,0,2,Nova Esports,VCT 2025 Stage 2,Stage 2,2025-07-02,2,https://www.vlr.gg/match/99706/funplus-phoenix-vs-nova-esports,2,False,2025,7,3,Close,2025-08-19 14:09:47
+VCT_2025_Stage_2_49,KOI,Team Vitality,1,2,Team Vitality,VCT 2025 Stage 2,Stage 2,2025-05-16,3,https://www.vlr.gg/match/24661/koi-vs-team-vitality,1,True,2025,5,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_1,Gen.G,Talon Esports,3,1,Gen.G,VCT 2025 Masters Toronto,Masters,2025-06-22,4,https://www.vlr.gg/match/52743/gen.g-vs-talon-esports,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_2,FunPlus Phoenix,Gen.G,1,2,Gen.G,VCT 2025 Masters Toronto,Masters,2025-06-16,3,https://www.vlr.gg/match/93957/funplus-phoenix-vs-gen.g,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_3,EDward Gaming,Leviatán,2,0,EDward Gaming,VCT 2025 Masters Toronto,Masters,2025-06-18,2,https://www.vlr.gg/match/69763/edward-gaming-vs-leviatán,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_4,FunPlus Phoenix,JDG,1,2,JDG,VCT 2025 Masters Toronto,Masters,2025-06-23,3,https://www.vlr.gg/match/41726/funplus-phoenix-vs-jdg,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_5,EDward Gaming,Evil Geniuses,1,3,Evil Geniuses,VCT 2025 Masters Toronto,Masters,2025-06-10,4,https://www.vlr.gg/match/65612/edward-gaming-vs-evil-geniuses,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_6,NAVI,EDward Gaming,0,3,EDward Gaming,VCT 2025 Masters Toronto,Masters,2025-06-14,3,https://www.vlr.gg/match/18035/navi-vs-edward-gaming,3,False,2025,6,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_7,Global Esports,EDward Gaming,2,3,EDward Gaming,VCT 2025 Masters Toronto,Masters,2025-06-10,5,https://www.vlr.gg/match/34112/global-esports-vs-edward-gaming,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_8,FunPlus Phoenix,BBL Esports,2,3,BBL Esports,VCT 2025 Masters Toronto,Masters,2025-06-17,5,https://www.vlr.gg/match/10936/funplus-phoenix-vs-bbl-esports,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_9,T1,Loud,2,3,Loud,VCT 2025 Masters Toronto,Masters,2025-06-22,5,https://www.vlr.gg/match/52015/t1-vs-loud,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_10,Tyloo,Leviatán,3,1,Tyloo,VCT 2025 Masters Toronto,Masters,2025-06-11,4,https://www.vlr.gg/match/75336/tyloo-vs-leviatán,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_11,BBL Esports,Evil Geniuses,1,2,Evil Geniuses,VCT 2025 Masters Toronto,Masters,2025-06-24,3,https://www.vlr.gg/match/87986/bbl-esports-vs-evil-geniuses,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_12,NAVI,FunPlus Phoenix,0,2,FunPlus Phoenix,VCT 2025 Masters Toronto,Masters,2025-06-17,2,https://www.vlr.gg/match/97464/navi-vs-funplus-phoenix,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_13,Team Heretics,Leviatán,3,1,Team Heretics,VCT 2025 Masters Toronto,Masters,2025-06-14,4,https://www.vlr.gg/match/15092/team-heretics-vs-leviatán,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_14,NRG,JDG,1,2,JDG,VCT 2025 Masters Toronto,Masters,2025-06-22,3,https://www.vlr.gg/match/33820/nrg-vs-jdg,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_15,Gen.G,NRG,0,3,NRG,VCT 2025 Masters Toronto,Masters,2025-06-20,3,https://www.vlr.gg/match/15766/gen.g-vs-nrg,3,False,2025,6,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_16,NRG,Global Esports,0,2,Global Esports,VCT 2025 Masters Toronto,Masters,2025-06-16,2,https://www.vlr.gg/match/86342/nrg-vs-global-esports,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_17,DRX,FunPlus Phoenix,0,2,FunPlus Phoenix,VCT 2025 Masters Toronto,Masters,2025-06-24,2,https://www.vlr.gg/match/27124/drx-vs-funplus-phoenix,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_18,KOI,FNATIC,3,2,KOI,VCT 2025 Masters Toronto,Masters,2025-06-15,5,https://www.vlr.gg/match/39166/koi-vs-fnatic,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_19,Nova Esports,JDG,0,2,JDG,VCT 2025 Masters Toronto,Masters,2025-06-15,2,https://www.vlr.gg/match/23614/nova-esports-vs-jdg,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_20,DRX,Team Secret,1,2,Team Secret,VCT 2025 Masters Toronto,Masters,2025-06-19,3,https://www.vlr.gg/match/40079/drx-vs-team-secret,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_21,Sentinels,100 Thieves,1,2,100 Thieves,VCT 2025 Masters Toronto,Masters,2025-06-22,3,https://www.vlr.gg/match/77621/sentinels-vs-100-thieves,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_22,Talon Esports,Evil Geniuses,0,3,Evil Geniuses,VCT 2025 Masters Toronto,Masters,2025-06-13,3,https://www.vlr.gg/match/32064/talon-esports-vs-evil-geniuses,3,False,2025,6,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_23,Team Secret,DRX,2,3,DRX,VCT 2025 Masters Toronto,Masters,2025-06-25,5,https://www.vlr.gg/match/23504/team-secret-vs-drx,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_24,Team Vitality,Bilibili Gaming,2,0,Team Vitality,VCT 2025 Masters Toronto,Masters,2025-06-23,2,https://www.vlr.gg/match/68370/team-vitality-vs-bilibili-gaming,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_25,Loud,Gen.G,3,0,Loud,VCT 2025 Masters Toronto,Masters,2025-06-20,3,https://www.vlr.gg/match/33107/loud-vs-gen.g,3,False,2025,6,2,Decisive,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_26,NAVI,FunPlus Phoenix,1,3,FunPlus Phoenix,VCT 2025 Masters Toronto,Masters,2025-06-11,4,https://www.vlr.gg/match/42421/navi-vs-funplus-phoenix,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_27,FUT Esports,Sentinels,2,1,FUT Esports,VCT 2025 Masters Toronto,Masters,2025-06-11,3,https://www.vlr.gg/match/80603/fut-esports-vs-sentinels,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_28,NAVI,BBL Esports,2,3,BBL Esports,VCT 2025 Masters Toronto,Masters,2025-06-10,5,https://www.vlr.gg/match/87130/navi-vs-bbl-esports,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_29,JDG,DRX,0,2,DRX,VCT 2025 Masters Toronto,Masters,2025-06-18,2,https://www.vlr.gg/match/78197/jdg-vs-drx,2,False,2025,6,2,Close,2025-08-19 14:09:47
+VCT_2025_Masters_Toronto_30,FUT Esports,Team Secret,2,3,Team Secret,VCT 2025 Masters Toronto,Masters,2025-06-11,5,https://www.vlr.gg/match/98801/fut-esports-vs-team-secret,1,True,2025,6,2,Very Close,2025-08-19 14:09:47
+VCT_2025_Champions_1,NAVI,JDG,3,0,NAVI,VCT 2025 Champions,Champions,2025-08-19,3,https://www.vlr.gg/match/51999/navi-vs-jdg,3,False,2025,8,3,Decisive,2025-08-19 14:09:47
+VCT_2025_Champions_2,JDG,Team Secret,3,1,JDG,VCT 2025 Champions,Champions,2025-08-19,4,https://www.vlr.gg/match/12592/jdg-vs-team-secret,2,False,2025,8,3,Close,2025-08-19 14:09:47
+VCT_2025_Champions_3,Team Secret,Trace Esports,1,3,Trace Esports,VCT 2025 Champions,Champions,2025-08-21,4,https://www.vlr.gg/match/92527/team-secret-vs-trace-esports,2,False,2025,8,3,Close,2025-08-19 14:09:47
+VCT_2025_Champions_4,Nova Esports,Team Secret,3,0,Nova Esports,VCT 2025 Champions,Champions,2025-08-24,3,https://www.vlr.gg/match/52890/nova-esports-vs-team-secret,3,False,2025,8,3,Decisive,2025-08-19 14:09:47
+VCT_2025_Champions_5,Sentinels,NAVI,2,1,Sentinels,VCT 2025 Champions,Champions,2025-08-23,3,https://www.vlr.gg/match/56459/sentinels-vs-navi,1,True,2025,8,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Champions_6,Sentinels,Loud,2,1,Sentinels,VCT 2025 Champions,Champions,2025-08-24,3,https://www.vlr.gg/match/81859/sentinels-vs-loud,1,True,2025,8,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Champions_7,Leviatán,Loud,1,3,Loud,VCT 2025 Champions,Champions,2025-08-24,4,https://www.vlr.gg/match/74793/leviatán-vs-loud,2,False,2025,8,3,Close,2025-08-19 14:09:47
+VCT_2025_Champions_8,Team Heretics,EDward Gaming,2,1,Team Heretics,VCT 2025 Champions,Champions,2025-08-12,3,https://www.vlr.gg/match/40956/team-heretics-vs-edward-gaming,1,True,2025,8,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Champions_9,Cloud9,Leviatán,0,3,Leviatán,VCT 2025 Champions,Champions,2025-08-17,3,https://www.vlr.gg/match/67409/cloud9-vs-leviatán,3,False,2025,8,3,Decisive,2025-08-19 14:09:47
+VCT_2025_Champions_10,Team Vitality,FNATIC,1,3,FNATIC,VCT 2025 Champions,Champions,2025-08-22,4,https://www.vlr.gg/match/65985/team-vitality-vs-fnatic,2,False,2025,8,3,Close,2025-08-19 14:09:47
+VCT_2025_Champions_11,FunPlus Phoenix,Trace Esports,1,2,Trace Esports,VCT 2025 Champions,Champions,2025-08-18,3,https://www.vlr.gg/match/80491/funplus-phoenix-vs-trace-esports,1,True,2025,8,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Champions_12,EDward Gaming,Nova Esports,0,3,Nova Esports,VCT 2025 Champions,Champions,2025-08-15,3,https://www.vlr.gg/match/80725/edward-gaming-vs-nova-esports,3,False,2025,8,3,Decisive,2025-08-19 14:09:47
+VCT_2025_Champions_13,BBL Esports,Loud,1,2,Loud,VCT 2025 Champions,Champions,2025-08-12,3,https://www.vlr.gg/match/89916/bbl-esports-vs-loud,1,True,2025,8,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Champions_14,Loud,Trace Esports,1,3,Trace Esports,VCT 2025 Champions,Champions,2025-08-10,4,https://www.vlr.gg/match/78820/loud-vs-trace-esports,2,False,2025,8,3,Close,2025-08-19 14:09:47
+VCT_2025_Champions_15,Sentinels,EDward Gaming,0,2,EDward Gaming,VCT 2025 Champions,Champions,2025-08-12,2,https://www.vlr.gg/match/84659/sentinels-vs-edward-gaming,2,False,2025,8,3,Close,2025-08-19 14:09:47
+VCT_2025_Champions_16,BBL Esports,NRG,3,1,BBL Esports,VCT 2025 Champions,Champions,2025-08-25,4,https://www.vlr.gg/match/70175/bbl-esports-vs-nrg,2,False,2025,8,3,Close,2025-08-19 14:09:47
+VCT_2025_Champions_17,FNATIC,Bilibili Gaming,0,3,Bilibili Gaming,VCT 2025 Champions,Champions,2025-08-15,3,https://www.vlr.gg/match/50887/fnatic-vs-bilibili-gaming,3,False,2025,8,3,Decisive,2025-08-19 14:09:47
+VCT_2025_Champions_18,Team Heretics,Loud,1,2,Loud,VCT 2025 Champions,Champions,2025-08-21,3,https://www.vlr.gg/match/91517/team-heretics-vs-loud,1,True,2025,8,3,Very Close,2025-08-19 14:09:47
+VCT_2025_Champions_19,NRG,EDward Gaming,3,0,NRG,VCT 2025 Champions,Champions,2025-08-15,3,https://www.vlr.gg/match/26318/nrg-vs-edward-gaming,3,False,2025,8,3,Decisive,2025-08-19 14:09:47
+VCT_2025_Champions_20,FNATIC,Team Vitality,3,1,FNATIC,VCT 2025 Champions,Champions,2025-08-19,4,https://www.vlr.gg/match/78147/fnatic-vs-team-vitality,2,False,2025,8,3,Close,2025-08-19 14:09:47
+VCT_2025_Champions_21,Nova Esports,Global Esports,0,2,Global Esports,VCT 2025 Champions,Champions,2025-08-21,2,https://www.vlr.gg/match/47521/nova-esports-vs-global-esports,2,False,2025,8,3,Close,2025-08-19 14:09:47

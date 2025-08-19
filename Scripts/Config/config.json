@@ -1,0 +1,36 @@
+{
+  "scraping": {
+    "base_url": "https://www.vlr.gg",
+    "delay_between_requests": 2,
+    "max_retries": 3,
+    "timeout": 30,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "data": {
+    "data_folder": "G:\\PowerBI-Project\\Data",
+    "archive_folder": "G:\\PowerBI-Project\\Data\\Archive",
+    "max_file_age_days": 30
+  },
+  "automation": {
+    "schedule_hours": 6,
+    "validation_thresholds": {
+      "min_teams": 50,
+      "min_players": 200,
+      "min_matches": 100,
+      "min_events": 10
+    }
+  },
+  "notifications": {
+    "email_enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "",
+    "sender_password": "",
+    "recipient_email": ""
+  },
+  "power_bi": {
+    "workspace_id": "",
+    "dataset_id": "",
+    "refresh_enabled": false
+  }
+}

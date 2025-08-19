@@ -1,0 +1,17 @@
+{
+  "GenerationDate": "2025-08-19 14:09:26",
+  "TeamsGenerated": 28,
+  "PlayersGenerated": 112,
+  "MatchesGenerated": 167,
+  "EventsGenerated": 5,
+  "AgentsTracked": 22,
+  "MapsTracked": 10,
+  "DataFiles": [
+    "teams.csv",
+    "players.csv",
+    "matches.csv",
+    "events.csv",
+    "agent_meta.csv",
+    "map_meta.csv"
+  ]
+}

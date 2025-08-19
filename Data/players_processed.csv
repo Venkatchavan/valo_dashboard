@@ -1,0 +1,113 @@
+PlayerID,PlayerName,TeamName,Region,ACS,KDA,KAST,ADR,HSP,MostPlayedAgent,Role,Matches,Rounds,Kills,Deaths,Assists,FirstBloods,ClutchesWon,ClutchesPlayed,PlayerURL,LastUpdated,PerformanceTier,ClutchSuccessRate
+FNATIC_Derke,Derke,FNATIC,EMEA,213.3,1.06,75.6,121.6,33.6,Harbor,Controller,29,457,776,351,468,35,14,40,https://www.vlr.gg/player/6068/derke,2025-08-19 14:09:47,Professional,35.0
+FNATIC_Chronicle,Chronicle,FNATIC,EMEA,221.3,0.84,83.9,151.4,19.3,Omen,Controller,19,638,951,426,223,74,19,15,https://www.vlr.gg/player/9768/chronicle,2025-08-19 14:09:47,Professional,126.67
+FNATIC_Leo,Leo,FNATIC,EMEA,189.5,1.25,76.7,142.1,20.7,Deadlock,Sentinel,15,573,407,651,577,70,11,12,https://www.vlr.gg/player/8351/leo,2025-08-19 14:09:47,Competitive,91.67
+FNATIC_Boaster,Boaster,FNATIC,EMEA,221.5,1.54,68.3,126.1,32.6,Reyna,Duelist,21,431,660,544,408,22,14,35,https://www.vlr.gg/player/4469/boaster,2025-08-19 14:09:47,Professional,40.0
+FNATIC_Alfajer,Alfajer,FNATIC,EMEA,239.3,1.09,69.2,157.0,28.0,Viper,Controller,20,336,513,496,473,27,11,36,https://www.vlr.gg/player/7265/alfajer,2025-08-19 14:09:47,Professional,30.56
+Sentinels_TenZ,TenZ,Sentinels,,199.8,1.34,65.1,150.7,19.8,Omen,Controller,18,303,478,426,568,21,20,12,https://www.vlr.gg/player/6906/tenz,2025-08-19 14:09:47,Competitive,166.67
+Sentinels_zekken,zekken,Sentinels,,265.7,1.38,75.4,166.4,31.2,Jett,Duelist,26,654,500,753,591,69,23,22,https://www.vlr.gg/player/9452/zekken,2025-08-19 14:09:47,Elite,104.55
+Sentinels_johnqt,johnqt,Sentinels,,229.2,1.61,84.2,139.8,31.3,KAY/O,Initiator,35,317,1156,699,370,51,19,22,https://www.vlr.gg/player/8442/johnqt,2025-08-19 14:09:47,Professional,86.36
+Sentinels_Sacy,Sacy,Sentinels,,188.8,0.95,80.3,164.2,25.0,Neon,Duelist,24,570,1142,893,395,79,25,33,https://www.vlr.gg/player/8848/sacy,2025-08-19 14:09:47,Competitive,75.76
+Sentinels_zellsis,zellsis,Sentinels,,202.8,1.01,84.3,153.9,18.6,Yoru,Duelist,20,332,792,506,331,39,20,34,https://www.vlr.gg/player/5144/zellsis,2025-08-19 14:09:47,Professional,58.82
+Paper_Rex_f0rsakeN,f0rsakeN,Paper Rex,PAC,246.9,1.11,82.9,145.9,24.9,Cypher,Sentinel,20,518,1010,881,222,59,7,18,https://www.vlr.gg/player/6441/f0rsaken,2025-08-19 14:09:47,Professional,38.89
+Paper_Rex_mindfreak,mindfreak,Paper Rex,PAC,249.5,1.18,74.5,137.6,28.7,Jett,Duelist,30,420,681,837,490,20,12,16,https://www.vlr.gg/player/1418/mindfreak,2025-08-19 14:09:47,Professional,75.0
+Paper_Rex_Jinggg,Jinggg,Paper Rex,PAC,216.1,1.63,80.4,123.8,17.5,Neon,Duelist,26,533,800,691,406,24,23,38,https://www.vlr.gg/player/9570/jinggg,2025-08-19 14:09:47,Professional,60.53
+Paper_Rex_something,something,Paper Rex,PAC,270.1,1.7,66.7,176.8,22.3,Deadlock,Sentinel,15,531,456,696,473,48,5,18,https://www.vlr.gg/player/5754/something,2025-08-19 14:09:47,Elite,27.78
+Paper_Rex_d4v41,d4v41,Paper Rex,PAC,195.0,1.41,81.6,178.8,23.2,Viper,Controller,19,558,1189,751,262,20,18,39,https://www.vlr.gg/player/2874/d4v41,2025-08-19 14:09:47,Competitive,46.15
+EDward_Gaming_Smoggy,Smoggy,EDward Gaming,CN,265.1,1.49,79.1,155.7,29.3,Reyna,Duelist,23,710,1027,731,424,68,25,15,https://www.vlr.gg/player/5348/smoggy,2025-08-19 14:09:47,Elite,166.67
+EDward_Gaming_nobody,nobody,EDward Gaming,CN,226.2,1.23,74.6,135.9,15.6,Reyna,Duelist,31,400,668,771,222,54,19,29,https://www.vlr.gg/player/1930/nobody,2025-08-19 14:09:47,Professional,65.52
+EDward_Gaming_KangKang,KangKang,EDward Gaming,CN,204.0,1.75,79.2,147.5,17.7,Skye,Initiator,17,390,403,748,341,39,16,13,https://www.vlr.gg/player/3832/kangkang,2025-08-19 14:09:47,Professional,123.08
+EDward_Gaming_Chichoo,Chichoo,EDward Gaming,CN,204.0,1.54,84.0,160.0,18.9,Chamber,Sentinel,25,688,672,427,203,56,9,30,https://www.vlr.gg/player/6737/chichoo,2025-08-19 14:09:47,Professional,30.0
+EDward_Gaming_S1Mon,S1Mon,EDward Gaming,CN,213.6,1.04,82.7,151.8,32.5,Cypher,Sentinel,28,383,771,471,283,57,20,34,https://www.vlr.gg/player/1685/s1mon,2025-08-19 14:09:47,Professional,58.82
+Team_Heretics_Player1,Player1,Team Heretics,EMEA,169.8,1.09,73.6,127.5,29.0,Fade,Initiator,14,264,282,383,330,29,10,14,https://www.vlr.gg/player/8842/player1,2025-08-19 14:09:47,Competitive,71.43
+Team_Heretics_Player2,Player2,Team Heretics,EMEA,187.3,1.49,70.0,140.8,27.4,Omen,Controller,11,470,224,531,248,23,12,5,https://www.vlr.gg/player/5545/player2,2025-08-19 14:09:47,Competitive,240.0
+Team_Heretics_Player3,Player3,Team Heretics,EMEA,227.3,0.82,67.1,129.5,20.1,Neon,Duelist,23,232,501,382,375,22,15,7,https://www.vlr.gg/player/7168/player3,2025-08-19 14:09:47,Professional,214.29
+Team_Heretics_Player4,Player4,Team Heretics,EMEA,155.2,0.77,64.7,134.6,24.4,Reyna,Duelist,15,495,574,429,239,24,9,16,https://www.vlr.gg/player/9422/player4,2025-08-19 14:09:47,Competitive,56.25
+Team_Heretics_Player5,Player5,Team Heretics,EMEA,204.5,1.15,79.1,128.8,17.3,Viper,Controller,14,548,506,588,324,35,13,5,https://www.vlr.gg/player/8082/player5,2025-08-19 14:09:47,Professional,260.0
+NAVI_Player1,Player1,NAVI,EMEA,214.7,1.18,65.0,102.1,16.4,Chamber,Sentinel,21,330,429,323,118,24,12,5,https://www.vlr.gg/player/8590/player1,2025-08-19 14:09:47,Professional,240.0
+NAVI_Player2,Player2,NAVI,EMEA,229.0,1.3,69.1,145.2,15.4,Breach,Initiator,19,460,242,378,242,50,15,25,https://www.vlr.gg/player/6271/player2,2025-08-19 14:09:47,Professional,60.0
+NAVI_Player3,Player3,NAVI,EMEA,227.0,0.92,60.5,140.8,18.4,Brimstone,Controller,24,319,696,609,277,26,11,21,https://www.vlr.gg/player/2473/player3,2025-08-19 14:09:47,Professional,52.38
+FUT_Esports_Player1,Player1,FUT Esports,EMEA,214.2,1.42,60.8,150.0,14.9,Deadlock,Sentinel,29,531,540,306,325,13,3,5,https://www.vlr.gg/player/7270/player1,2025-08-19 14:09:47,Professional,60.0
+FUT_Esports_Player2,Player2,FUT Esports,EMEA,160.5,0.86,60.6,120.3,19.0,Yoru,Duelist,23,540,306,483,319,32,7,12,https://www.vlr.gg/player/2447/player2,2025-08-19 14:09:47,Competitive,58.33
+FUT_Esports_Player3,Player3,FUT Esports,EMEA,192.0,1.28,71.0,150.2,22.3,Harbor,Controller,17,333,363,330,312,46,10,5,https://www.vlr.gg/player/7714/player3,2025-08-19 14:09:47,Competitive,200.0
+FUT_Esports_Player4,Player4,FUT Esports,EMEA,172.6,1.41,77.4,142.5,20.7,Harbor,Controller,12,228,567,593,389,30,3,19,https://www.vlr.gg/player/5667/player4,2025-08-19 14:09:47,Competitive,15.79
+Team_Vitality_Player1,Player1,Team Vitality,EMEA,230.9,0.95,65.0,102.5,28.6,Neon,Duelist,27,352,671,665,146,28,7,13,https://www.vlr.gg/player/3970/player1,2025-08-19 14:09:47,Professional,53.85
+Team_Vitality_Player2,Player2,Team Vitality,EMEA,192.9,0.74,69.3,154.4,22.8,Deadlock,Sentinel,28,278,523,665,267,46,6,24,https://www.vlr.gg/player/1487/player2,2025-08-19 14:09:47,Competitive,25.0
+Team_Vitality_Player3,Player3,Team Vitality,EMEA,173.9,0.91,75.1,138.0,15.0,Astra,Controller,12,303,290,487,292,17,15,15,https://www.vlr.gg/player/9705/player3,2025-08-19 14:09:47,Competitive,100.0
+Team_Vitality_Player4,Player4,Team Vitality,EMEA,163.6,1.09,71.0,111.9,24.8,Phoenix,Duelist,13,496,578,278,364,10,6,12,https://www.vlr.gg/player/6199/player4,2025-08-19 14:09:47,Competitive,50.0
+KOI_Player1,Player1,KOI,EMEA,157.7,1.4,62.5,106.5,24.1,Phoenix,Duelist,10,579,335,265,328,44,9,14,https://www.vlr.gg/player/8962/player1,2025-08-19 14:09:47,Competitive,64.29
+KOI_Player2,Player2,KOI,EMEA,195.6,0.93,79.2,114.9,21.6,Viper,Controller,17,565,232,215,116,17,10,22,https://www.vlr.gg/player/6680/player2,2025-08-19 14:09:47,Competitive,45.45
+KOI_Player3,Player3,KOI,EMEA,160.1,1.22,68.9,143.9,27.4,Omen,Controller,16,510,266,503,290,49,6,17,https://www.vlr.gg/player/5558/player3,2025-08-19 14:09:47,Competitive,35.29
+KOI_Player4,Player4,KOI,EMEA,236.7,1.02,75.6,128.4,22.5,Skye,Initiator,14,445,267,412,185,21,7,9,https://www.vlr.gg/player/6758/player4,2025-08-19 14:09:47,Professional,77.78
+BBL_Esports_Player1,Player1,BBL Esports,EMEA,233.8,0.96,65.0,110.1,25.8,Fade,Initiator,25,269,221,567,104,39,14,18,https://www.vlr.gg/player/9166/player1,2025-08-19 14:09:47,Professional,77.78
+BBL_Esports_Player2,Player2,BBL Esports,EMEA,226.5,1.05,60.3,141.2,16.9,Sage,Sentinel,17,475,282,430,205,36,11,16,https://www.vlr.gg/player/1091/player2,2025-08-19 14:09:47,Professional,68.75
+BBL_Esports_Player3,Player3,BBL Esports,EMEA,233.1,0.86,65.9,149.7,15.6,Harbor,Controller,11,440,675,648,133,50,5,25,https://www.vlr.gg/player/1438/player3,2025-08-19 14:09:47,Professional,20.0
+BBL_Esports_Player4,Player4,BBL Esports,EMEA,183.3,0.84,61.6,129.6,24.6,Jett,Duelist,21,304,208,655,339,44,7,17,https://www.vlr.gg/player/6833/player4,2025-08-19 14:09:47,Competitive,41.18
+NRG_Player1,Player1,NRG,,172.8,0.7,78.8,114.8,28.8,Chamber,Sentinel,13,451,531,446,181,10,12,8,https://www.vlr.gg/player/7425/player1,2025-08-19 14:09:47,Competitive,150.0
+NRG_Player2,Player2,NRG,,180.9,0.98,65.6,147.6,18.1,Skye,Initiator,22,499,755,485,355,22,5,16,https://www.vlr.gg/player/6417/player2,2025-08-19 14:09:47,Competitive,31.25
+NRG_Player3,Player3,NRG,,163.9,1.45,78.0,103.7,25.5,Fade,Initiator,10,351,633,343,113,34,3,11,https://www.vlr.gg/player/4145/player3,2025-08-19 14:09:47,Competitive,27.27
+Cloud9_Player1,Player1,Cloud9,,246.5,1.49,66.2,112.1,22.4,Killjoy,Sentinel,20,550,790,355,120,37,11,19,https://www.vlr.gg/player/4027/player1,2025-08-19 14:09:47,Professional,57.89
+Cloud9_Player2,Player2,Cloud9,,221.7,0.85,72.5,142.4,26.3,Chamber,Sentinel,24,416,409,292,270,35,5,12,https://www.vlr.gg/player/1650/player2,2025-08-19 14:09:47,Professional,41.67
+Cloud9_Player3,Player3,Cloud9,,170.1,1.46,66.9,103.4,24.3,Deadlock,Sentinel,11,564,409,589,385,39,4,22,https://www.vlr.gg/player/1831/player3,2025-08-19 14:09:47,Competitive,18.18
+Cloud9_Player4,Player4,Cloud9,,242.4,1.33,75.1,143.7,20.0,Cypher,Sentinel,22,537,452,364,240,45,14,19,https://www.vlr.gg/player/7951/player4,2025-08-19 14:09:47,Professional,73.68
+Loud_Player1,Player1,Loud,,185.9,1.21,74.5,126.3,14.8,Raze,Duelist,21,479,558,413,342,14,15,12,https://www.vlr.gg/player/7973/player1,2025-08-19 14:09:47,Competitive,125.0
+Loud_Player2,Player2,Loud,,219.0,0.87,74.4,146.9,29.1,Neon,Duelist,14,430,630,579,260,25,11,11,https://www.vlr.gg/player/4863/player2,2025-08-19 14:09:47,Professional,100.0
+Loud_Player3,Player3,Loud,,221.1,0.97,62.8,159.8,14.6,Fade,Initiator,24,519,479,390,217,24,8,21,https://www.vlr.gg/player/8810/player3,2025-08-19 14:09:47,Professional,38.1
+Loud_Player4,Player4,Loud,,172.0,0.99,70.5,114.0,23.9,Chamber,Sentinel,18,310,392,621,135,41,15,15,https://www.vlr.gg/player/2028/player4,2025-08-19 14:09:47,Competitive,100.0
+Leviatán_Player1,Player1,Leviatán,,150.8,0.99,67.2,152.3,18.7,Killjoy,Sentinel,23,595,682,489,139,28,14,11,https://www.vlr.gg/player/4018/player1,2025-08-19 14:09:47,Competitive,127.27
+Leviatán_Player2,Player2,Leviatán,,248.7,0.88,76.9,101.3,13.8,Raze,Duelist,30,364,701,507,249,14,7,7,https://www.vlr.gg/player/8417/player2,2025-08-19 14:09:47,Professional,100.0
+Leviatán_Player3,Player3,Leviatán,,248.9,1.15,75.6,145.4,24.0,Chamber,Sentinel,24,349,505,353,119,26,14,24,https://www.vlr.gg/player/5135/player3,2025-08-19 14:09:47,Professional,58.33
+Leviatán_Player4,Player4,Leviatán,,174.1,0.89,67.1,107.9,20.9,Yoru,Duelist,17,474,272,607,287,29,15,15,https://www.vlr.gg/player/3941/player4,2025-08-19 14:09:47,Competitive,100.0
+Leviatán_Player5,Player5,Leviatán,,154.1,0.99,76.0,143.1,23.6,Chamber,Sentinel,17,353,300,263,310,11,11,6,https://www.vlr.gg/player/1024/player5,2025-08-19 14:09:47,Competitive,183.33
+Evil_Geniuses_Player1,Player1,Evil Geniuses,,224.4,0.81,79.7,148.0,21.2,Yoru,Duelist,30,427,420,213,304,26,12,5,https://www.vlr.gg/player/8996/player1,2025-08-19 14:09:47,Professional,240.0
+Evil_Geniuses_Player2,Player2,Evil Geniuses,,177.1,1.11,65.9,115.2,21.7,Cypher,Sentinel,13,484,718,321,138,12,11,7,https://www.vlr.gg/player/5580/player2,2025-08-19 14:09:47,Competitive,157.14
+Evil_Geniuses_Player3,Player3,Evil Geniuses,,230.0,1.12,79.4,130.1,21.0,Breach,Initiator,22,509,653,677,389,50,2,19,https://www.vlr.gg/player/6466/player3,2025-08-19 14:09:47,Professional,10.53
+100_Thieves_Player1,Player1,100 Thieves,,204.8,1.41,73.9,148.1,14.6,Breach,Initiator,19,318,356,496,318,12,10,5,https://www.vlr.gg/player/6629/player1,2025-08-19 14:09:47,Professional,200.0
+100_Thieves_Player2,Player2,100 Thieves,,173.3,1.5,73.8,146.0,15.8,Gekko,Initiator,14,306,521,330,186,37,4,15,https://www.vlr.gg/player/6356/player2,2025-08-19 14:09:47,Competitive,26.67
+100_Thieves_Player3,Player3,100 Thieves,,193.2,1.31,63.7,154.3,19.0,Viper,Controller,12,589,418,297,392,21,2,5,https://www.vlr.gg/player/3629/player3,2025-08-19 14:09:47,Competitive,40.0
+DRX_Player1,Player1,DRX,PAC,220.2,0.83,70.5,123.5,29.6,Omen,Controller,11,213,798,277,339,31,5,7,https://www.vlr.gg/player/9878/player1,2025-08-19 14:09:47,Professional,71.43
+DRX_Player2,Player2,DRX,PAC,193.3,1.14,79.2,100.6,18.5,Breach,Initiator,20,544,368,265,372,47,4,22,https://www.vlr.gg/player/1444/player2,2025-08-19 14:09:47,Competitive,18.18
+DRX_Player3,Player3,DRX,PAC,178.3,1.27,69.8,133.0,25.2,KAY/O,Initiator,19,322,516,700,162,39,5,14,https://www.vlr.gg/player/3835/player3,2025-08-19 14:09:47,Competitive,35.71
+DRX_Player4,Player4,DRX,PAC,170.2,1.49,68.4,147.2,14.5,KAY/O,Initiator,22,545,480,639,339,42,7,23,https://www.vlr.gg/player/2826/player4,2025-08-19 14:09:47,Competitive,30.43
+DRX_Player5,Player5,DRX,PAC,151.0,1.42,67.5,114.6,14.0,Breach,Initiator,19,280,778,208,392,43,13,12,https://www.vlr.gg/player/9864/player5,2025-08-19 14:09:47,Competitive,108.33
+Gen.G_Player1,Player1,Gen.G,PAC,182.9,1.16,65.4,119.6,13.4,Jett,Duelist,10,310,342,236,152,15,10,7,https://www.vlr.gg/player/4125/player1,2025-08-19 14:09:47,Competitive,142.86
+Gen.G_Player2,Player2,Gen.G,PAC,191.9,1.11,79.0,130.9,24.3,Viper,Controller,29,372,669,600,182,30,15,6,https://www.vlr.gg/player/7116/player2,2025-08-19 14:09:47,Competitive,250.0
+Gen.G_Player3,Player3,Gen.G,PAC,239.0,1.26,63.9,116.2,19.0,Breach,Initiator,18,355,333,210,252,27,14,17,https://www.vlr.gg/player/2400/player3,2025-08-19 14:09:47,Professional,82.35
+Gen.G_Player4,Player4,Gen.G,PAC,187.0,1.27,75.1,138.1,26.2,Harbor,Controller,16,495,264,449,235,36,8,13,https://www.vlr.gg/player/8884/player4,2025-08-19 14:09:47,Competitive,61.54
+T1_Player1,Player1,T1,PAC,159.0,1.1,64.6,121.8,23.7,KAY/O,Initiator,29,369,702,595,105,45,7,24,https://www.vlr.gg/player/7118/player1,2025-08-19 14:09:47,Competitive,29.17
+T1_Player2,Player2,T1,PAC,157.3,1.31,68.8,110.7,21.0,Brimstone,Controller,10,537,429,535,166,21,3,23,https://www.vlr.gg/player/6086/player2,2025-08-19 14:09:47,Competitive,13.04
+T1_Player3,Player3,T1,PAC,203.9,1.37,77.2,101.6,14.3,Astra,Controller,25,422,277,368,207,41,9,6,https://www.vlr.gg/player/6373/player3,2025-08-19 14:09:47,Professional,150.0
+T1_Player4,Player4,T1,PAC,175.8,1.43,70.7,146.1,13.3,Chamber,Sentinel,20,300,596,535,296,11,13,19,https://www.vlr.gg/player/4881/player4,2025-08-19 14:09:47,Competitive,68.42
+Talon_Esports_Player1,Player1,Talon Esports,PAC,156.6,0.95,61.7,148.8,27.5,Phoenix,Duelist,28,282,390,645,150,37,4,13,https://www.vlr.gg/player/8249/player1,2025-08-19 14:09:47,Competitive,30.77
+Talon_Esports_Player2,Player2,Talon Esports,PAC,199.2,0.85,67.0,118.0,24.8,Sova,Initiator,18,382,707,253,378,38,13,17,https://www.vlr.gg/player/6137/player2,2025-08-19 14:09:47,Competitive,76.47
+Talon_Esports_Player3,Player3,Talon Esports,PAC,177.7,1.42,76.7,151.3,28.4,Brimstone,Controller,11,202,246,348,119,31,12,6,https://www.vlr.gg/player/3482/player3,2025-08-19 14:09:47,Competitive,200.0
+Team_Secret_Player1,Player1,Team Secret,PAC,196.1,1.38,63.0,132.1,29.3,Raze,Duelist,20,333,572,258,303,28,10,18,https://www.vlr.gg/player/5634/player1,2025-08-19 14:09:47,Competitive,55.56
+Team_Secret_Player2,Player2,Team Secret,PAC,219.7,0.7,79.3,158.3,19.1,Yoru,Duelist,14,318,206,418,273,30,10,6,https://www.vlr.gg/player/1802/player2,2025-08-19 14:09:47,Professional,166.67
+Team_Secret_Player3,Player3,Team Secret,PAC,186.9,0.87,65.8,108.9,28.8,Cypher,Sentinel,22,481,612,273,199,40,5,8,https://www.vlr.gg/player/3321/player3,2025-08-19 14:09:47,Competitive,62.5
+Team_Secret_Player4,Player4,Team Secret,PAC,160.9,0.98,77.4,137.2,18.6,Raze,Duelist,25,454,527,456,137,45,15,7,https://www.vlr.gg/player/7281/player4,2025-08-19 14:09:47,Competitive,214.29
+Global_Esports_Player1,Player1,Global Esports,PAC,242.1,1.19,72.5,106.6,29.2,Phoenix,Duelist,28,425,284,253,206,30,10,14,https://www.vlr.gg/player/1575/player1,2025-08-19 14:09:47,Professional,71.43
+Global_Esports_Player2,Player2,Global Esports,PAC,185.9,1.11,60.1,124.2,18.5,Cypher,Sentinel,23,577,238,661,267,10,6,16,https://www.vlr.gg/player/9526/player2,2025-08-19 14:09:47,Competitive,37.5
+Global_Esports_Player3,Player3,Global Esports,PAC,196.0,0.98,78.7,106.5,21.6,Sage,Sentinel,24,351,225,301,113,24,12,13,https://www.vlr.gg/player/1831/player3,2025-08-19 14:09:47,Competitive,92.31
+Global_Esports_Player4,Player4,Global Esports,PAC,212.0,1.32,65.0,139.8,16.4,Reyna,Duelist,26,558,669,454,294,17,11,12,https://www.vlr.gg/player/9451/player4,2025-08-19 14:09:47,Professional,91.67
+Global_Esports_Player5,Player5,Global Esports,PAC,157.1,1.45,66.4,139.9,23.3,Skye,Initiator,23,329,752,289,394,26,14,24,https://www.vlr.gg/player/8444/player5,2025-08-19 14:09:47,Competitive,58.33
+Bilibili_Gaming_Player1,Player1,Bilibili Gaming,CN,201.5,1.44,79.5,105.3,16.8,Yoru,Duelist,22,466,200,219,382,19,5,8,https://www.vlr.gg/player/2696/player1,2025-08-19 14:09:47,Professional,62.5
+Bilibili_Gaming_Player2,Player2,Bilibili Gaming,CN,220.9,0.89,73.6,148.4,23.7,Astra,Controller,22,347,269,549,379,26,8,22,https://www.vlr.gg/player/4337/player2,2025-08-19 14:09:47,Professional,36.36
+Bilibili_Gaming_Player3,Player3,Bilibili Gaming,CN,207.3,1.2,65.6,110.0,22.7,Sage,Sentinel,16,343,696,535,391,31,4,15,https://www.vlr.gg/player/1794/player3,2025-08-19 14:09:47,Professional,26.67
+JDG_Player1,Player1,JDG,CN,202.4,0.83,67.1,124.6,16.8,Viper,Controller,19,239,508,426,311,30,13,13,https://www.vlr.gg/player/9791/player1,2025-08-19 14:09:47,Professional,100.0
+JDG_Player2,Player2,JDG,CN,225.9,1.31,77.9,157.8,19.8,Harbor,Controller,20,350,758,490,155,40,12,18,https://www.vlr.gg/player/6710/player2,2025-08-19 14:09:47,Professional,66.67
+JDG_Player3,Player3,JDG,CN,249.1,1.12,66.3,157.8,29.2,Deadlock,Sentinel,13,475,653,306,134,29,5,6,https://www.vlr.gg/player/8472/player3,2025-08-19 14:09:47,Professional,83.33
+JDG_Player4,Player4,JDG,CN,188.3,1.22,62.0,150.3,23.4,Reyna,Duelist,30,256,449,374,322,22,7,24,https://www.vlr.gg/player/8015/player4,2025-08-19 14:09:47,Competitive,29.17
+Trace_Esports_Player1,Player1,Trace Esports,CN,247.2,1.42,65.0,124.3,24.4,Cypher,Sentinel,12,365,648,394,106,30,7,9,https://www.vlr.gg/player/9084/player1,2025-08-19 14:09:47,Professional,77.78
+Trace_Esports_Player2,Player2,Trace Esports,CN,225.2,1.42,70.4,137.7,21.0,Cypher,Sentinel,18,595,618,432,313,27,5,19,https://www.vlr.gg/player/7645/player2,2025-08-19 14:09:47,Professional,26.32
+Trace_Esports_Player3,Player3,Trace Esports,CN,186.3,1.5,70.0,113.7,12.2,Deadlock,Sentinel,15,528,462,473,142,45,8,20,https://www.vlr.gg/player/5655/player3,2025-08-19 14:09:47,Competitive,40.0
+Trace_Esports_Player4,Player4,Trace Esports,CN,183.8,1.48,78.6,120.2,26.7,Raze,Duelist,24,315,491,324,359,19,7,18,https://www.vlr.gg/player/2248/player4,2025-08-19 14:09:47,Competitive,38.89
+FunPlus_Phoenix_Player1,Player1,FunPlus Phoenix,CN,222.6,1.12,70.5,132.9,16.1,Skye,Initiator,27,580,498,588,397,44,8,8,https://www.vlr.gg/player/5232/player1,2025-08-19 14:09:47,Professional,100.0
+FunPlus_Phoenix_Player2,Player2,FunPlus Phoenix,CN,234.1,1.38,69.5,149.8,23.5,Killjoy,Sentinel,20,559,276,225,349,47,9,12,https://www.vlr.gg/player/7271/player2,2025-08-19 14:09:47,Professional,75.0
+FunPlus_Phoenix_Player3,Player3,FunPlus Phoenix,CN,180.2,0.8,68.8,159.0,16.6,Omen,Controller,10,504,773,525,203,12,10,19,https://www.vlr.gg/player/5006/player3,2025-08-19 14:09:47,Competitive,52.63
+Tyloo_Player1,Player1,Tyloo,CN,190.6,1.3,68.6,124.0,17.9,Skye,Initiator,11,468,594,320,201,40,13,17,https://www.vlr.gg/player/7755/player1,2025-08-19 14:09:47,Competitive,76.47
+Tyloo_Player2,Player2,Tyloo,CN,236.4,0.98,76.9,133.0,22.2,Yoru,Duelist,24,307,700,695,190,11,13,11,https://www.vlr.gg/player/2662/player2,2025-08-19 14:09:47,Professional,118.18
+Tyloo_Player3,Player3,Tyloo,CN,192.6,0.82,69.2,157.5,29.2,Brimstone,Controller,24,351,680,385,231,18,8,21,https://www.vlr.gg/player/8388/player3,2025-08-19 14:09:47,Competitive,38.1
+Tyloo_Player4,Player4,Tyloo,CN,228.0,1.0,64.0,101.6,14.2,Breach,Initiator,13,507,271,316,243,35,7,18,https://www.vlr.gg/player/9166/player4,2025-08-19 14:09:47,Professional,38.89
+Nova_Esports_Player1,Player1,Nova Esports,CN,230.4,0.82,77.2,126.9,23.7,Viper,Controller,25,519,797,451,184,49,12,8,https://www.vlr.gg/player/2269/player1,2025-08-19 14:09:47,Professional,150.0
+Nova_Esports_Player2,Player2,Nova Esports,CN,181.6,0.81,61.1,120.0,13.4,Sova,Initiator,22,260,401,358,107,14,9,19,https://www.vlr.gg/player/5375/player2,2025-08-19 14:09:47,Competitive,47.37
+Nova_Esports_Player3,Player3,Nova Esports,CN,204.5,1.37,60.8,128.8,17.2,Astra,Controller,14,567,662,502,199,40,5,8,https://www.vlr.gg/player/7946/player3,2025-08-19 14:09:47,Professional,62.5

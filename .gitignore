@@ -1,0 +1,82 @@
+# Valorant Esports Dashboard - Git Ignore File
+
+# Power BI temporary files
+*.tmp
+*~$*
+*.pbix.tmp
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Log files
+*.log
+logs/*.log
+
+# Chrome WebDriver
+chromedriver.exe
+chromedriver
+
+# Data backup files
+*.bak
+*.backup
+
+# Windows thumbnail cache files
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Mac files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+temp/
+tmp/
+
+# Large data files (optional - uncomment if datasets become too large)
+# data/Raw/*.csv
+# data/Archive/*.csv
+
+# Sensitive configuration (uncomment if you add API keys or credentials)
+# config.py
+# .env

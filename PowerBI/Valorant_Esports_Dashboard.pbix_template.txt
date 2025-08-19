@@ -1,0 +1,180 @@
+# Valorant Esports Dashboard - Power BI Template
+
+## Data Source Setup
+1. Open Power BI Desktop
+2. Click "Get Data" > "Text/CSV"
+3. Navigate to G:\PowerBI-Project\data and import these files:
+   - teams_processed.csv
+   - players_processed.csv
+   - matches_processed.csv
+   - agent_meta.csv
+   - map_meta.csv
+   - events.csv
+   - regional_summary.csv
+   - event_summary.csv
+   - role_summary.csv
+
+## Data Model Relationships
+After importing, create these relationships in the Model view:
+
+1. matches_processed[team1_id] -> teams_processed[team_id] (Many-to-One)
+2. matches_processed[team2_id] -> teams_processed[team_id] (Many-to-One)
+3. matches_processed[event_id] -> events[event_id] (Many-to-One)
+4. matches_processed[map] -> map_meta[map_name] (Many-to-One)
+5. players_processed[team_id] -> teams_processed[team_id] (Many-to-One)
+6. players_processed[region] -> regional_summary[region] (Many-to-One)
+7. players_processed[role] -> role_summary[role] (Many-to-One)
+
+## DAX Measures to Create
+
+### Key Performance Metrics
+```dax
+Total Matches = COUNTROWS(matches_processed)
+
+Win Rate % = 
+CALCULATE(
+    COUNTROWS(matches_processed),
+    matches_processed[winner] = SELECTEDVALUE(teams_processed[team_name])
+) / COUNTROWS(matches_processed) * 100
+
+Average Rating = AVERAGE(players_processed[rating])
+
+Maps Played = DISTINCTCOUNT(matches_processed[map])
+
+Events Participated = DISTINCTCOUNT(matches_processed[event_id])
+
+Regional Matches = 
+CALCULATE(
+    COUNTROWS(matches_processed),
+    matches_processed[region] = SELECTEDVALUE(teams_processed[region])
+)
+
+Top Performers = 
+TOPN(
+    5,
+    players_processed,
+    players_processed[rating],
+    DESC
+)
+
+Recent Form = 
+CALCULATE(
+    COUNTROWS(matches_processed),
+    matches_processed[date] >= TODAY() - 30
+)
+
+Map Win Rate = 
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(matches_processed),
+        matches_processed[winner] = SELECTEDVALUE(teams_processed[team_name])
+    ),
+    CALCULATE(
+        COUNTROWS(matches_processed),
+        matches_processed[team1_name] = SELECTEDVALUE(teams_processed[team_name]) ||
+        matches_processed[team2_name] = SELECTEDVALUE(teams_processed[team_name])
+    )
+) * 100
+
+Agent Pick Rate = 
+DIVIDE(
+    COUNTROWS(matches_processed),
+    CALCULATE(COUNTROWS(matches_processed), ALL(agent_meta))
+) * 100
+```
+
+### Time Intelligence
+```dax
+Matches This Month = 
+CALCULATE(
+    COUNTROWS(matches_processed),
+    DATESINPERIOD(matches_processed[date], TODAY(), -1, MONTH)
+)
+
+Matches Last Month = 
+CALCULATE(
+    COUNTROWS(matches_processed),
+    DATESINPERIOD(matches_processed[date], EOMONTH(TODAY(), -1), -1, MONTH)
+)
+
+Performance Trend = 
+VAR CurrentMonth = [Matches This Month]
+VAR LastMonth = [Matches Last Month]
+RETURN
+IF(LastMonth = 0, 0, (CurrentMonth - LastMonth) / LastMonth * 100)
+```
+
+## Dashboard Pages Structure
+
+### Page 1: Overview Dashboard
+**Visuals:**
+1. Card: Total Teams (28)
+2. Card: Total Players (112)  
+3. Card: Total Matches (167)
+4. Card: Active Events (5)
+5. Donut Chart: Matches by Region
+6. Bar Chart: Top 10 Teams by Win Rate
+7. Line Chart: Matches Over Time
+8. Table: Recent Matches (Top 10)
+
+### Page 2: Team Performance
+**Visuals:**
+1. Slicer: Team Selection
+2. Slicer: Region Filter
+3. Card: Team Win Rate %
+4. Card: Maps Played
+5. Card: Events Participated
+6. Bar Chart: Performance by Map
+7. Table: Team Roster with Ratings
+8. Scatter Plot: Rating vs Tier Level
+
+### Page 3: Player Analytics
+**Visuals:**
+1. Slicer: Player Selection
+2. Slicer: Role Filter
+3. Card: Player Rating
+4. Card: Team
+5. Card: Role
+6. Bar Chart: Top Players by Rating
+7. Scatter Plot: Players by Role and Rating
+8. Table: Player Performance Details
+
+### Page 4: Map & Agent Meta
+**Visuals:**
+1. Treemap: Map Popularity
+2. Bar Chart: Agent Pick Rates
+3. Matrix: Map Win Rates by Team
+4. Donut Chart: Agent Roles Distribution
+5. Table: Map Statistics
+6. Clustered Column: Agent Performance by Map
+
+### Page 5: Regional Analysis
+**Visuals:**
+1. Map Visual: Teams by Region
+2. Stacked Bar: Regional Performance
+3. Line Chart: Regional Trends
+4. Table: Regional Statistics
+5. Donut Chart: Events by Region
+
+## Color Scheme
+- Primary: #FF4655 (Valorant Red)
+- Secondary: #0F1419 (Dark)
+- Accent: #FFFBF5 (Light)
+- Success: #00D4AA
+- Warning: #FFB800
+
+## Filters Setup
+1. Create page-level filter for Date Range
+2. Create report-level filter for Region
+3. Add visual-level filters for specific charts as needed
+
+## Refresh Schedule
+1. Go to Power BI Service after publishing
+2. Set up scheduled refresh for daily updates
+3. Configure data source credentials
+
+## Publishing Steps
+1. Save the .pbix file to G:\PowerBI-Project\PowerBI\
+2. Publish to Power BI Service
+3. Configure refresh schedule
+4. Share with stakeholders

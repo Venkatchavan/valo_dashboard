@@ -1,0 +1,29 @@
+TeamID,TeamName,Region,Wins,Losses,WinRate,MapsWon,MapsLost,MapWinRate,RoundsWon,RoundsLost,TeamURL,LastUpdated,PerformanceTier
+FNATIC,FNATIC,EMEA,6,16,27.27,25,19,56.82,250,152,https://www.vlr.gg/team/3837/fnatic,2025-08-19 14:09:47,Struggling
+TEAM_HERETICS,Team Heretics,EMEA,22,6,78.57,39,17,69.64,546,153,https://www.vlr.gg/team/3380/team-heretics,2025-08-19 14:09:47,Elite
+NAVI,NAVI,EMEA,16,9,64.0,28,22,56.0,420,286,https://www.vlr.gg/team/5349/navi,2025-08-19 14:09:47,Strong
+FUT_ESPORTS,FUT Esports,EMEA,23,12,65.71,48,22,68.57,720,242,https://www.vlr.gg/team/8746/fut-esports,2025-08-19 14:09:47,Strong
+TEAM_VITALITY,Team Vitality,EMEA,19,18,51.35,43,31,58.11,602,310,https://www.vlr.gg/team/3442/team-vitality,2025-08-19 14:09:47,Competitive
+KOI,KOI,EMEA,21,8,72.41,53,34,60.92,636,374,https://www.vlr.gg/team/6853/koi,2025-08-19 14:09:47,Elite
+BBL_ESPORTS,BBL Esports,EMEA,25,8,75.76,42,24,63.64,630,264,https://www.vlr.gg/team/7255/bbl-esports,2025-08-19 14:09:47,Elite
+SENTINELS,Sentinels,Unknown,16,11,59.26,41,40,50.62,492,400,https://www.vlr.gg/team/6925/sentinels,2025-08-19 14:09:47,Strong
+NRG,NRG,Unknown,12,19,38.71,35,27,56.45,455,216,https://www.vlr.gg/team/9020/nrg,2025-08-19 14:09:47,Developing
+CLOUD9,Cloud9,Unknown,28,10,73.68,57,57,50.0,570,570,https://www.vlr.gg/team/2814/cloud9,2025-08-19 14:09:47,Elite
+LOUD,Loud,Unknown,11,17,39.29,27,29,48.21,324,232,https://www.vlr.gg/team/5178/loud,2025-08-19 14:09:47,Developing
+LEVIATÁN,Leviatán,Unknown,6,14,30.0,29,31,48.33,435,403,https://www.vlr.gg/team/5049/leviatán,2025-08-19 14:09:47,Developing
+EVIL_GENIUSES,Evil Geniuses,Unknown,12,25,32.43,76,35,68.47,1140,315,https://www.vlr.gg/team/6020/evil-geniuses,2025-08-19 14:09:47,Developing
+100_THIEVES,100 Thieves,Unknown,12,15,44.44,46,35,56.79,460,280,https://www.vlr.gg/team/6118/100-thieves,2025-08-19 14:09:47,Developing
+PAPER_REX,Paper Rex,PAC,8,12,40.0,19,21,47.5,209,189,https://www.vlr.gg/team/6504/paper-rex,2025-08-19 14:09:47,Developing
+DRX,DRX,PAC,13,8,61.9,26,16,61.9,312,176,https://www.vlr.gg/team/4543/drx,2025-08-19 14:09:47,Strong
+GEN.G,Gen.G,PAC,7,15,31.82,21,23,47.73,315,299,https://www.vlr.gg/team/8218/gen.g,2025-08-19 14:09:47,Developing
+T1,T1,PAC,18,21,46.15,71,46,60.68,923,506,https://www.vlr.gg/team/9986/t1,2025-08-19 14:09:47,Competitive
+TALON_ESPORTS,Talon Esports,PAC,20,5,80.0,33,17,66.0,495,221,https://www.vlr.gg/team/1289/talon-esports,2025-08-19 14:09:47,Elite
+TEAM_SECRET,Team Secret,PAC,25,12,67.57,57,54,51.35,741,702,https://www.vlr.gg/team/1638/team-secret,2025-08-19 14:09:47,Strong
+GLOBAL_ESPORTS,Global Esports,PAC,17,18,48.57,58,47,55.24,870,611,https://www.vlr.gg/team/7939/global-esports,2025-08-19 14:09:47,Competitive
+EDWARD_GAMING,EDward Gaming,CN,14,12,53.85,38,40,48.72,418,440,https://www.vlr.gg/team/7949/edward-gaming,2025-08-19 14:09:47,Competitive
+BILIBILI_GAMING,Bilibili Gaming,CN,16,8,66.67,29,43,40.28,406,473,https://www.vlr.gg/team/2904/bilibili-gaming,2025-08-19 14:09:47,Strong
+JDG,JDG,CN,15,11,57.69,23,29,44.23,230,232,https://www.vlr.gg/team/7108/jdg,2025-08-19 14:09:47,Strong
+TRACE_ESPORTS,Trace Esports,CN,27,7,79.41,70,32,68.63,980,256,https://www.vlr.gg/team/5667/trace-esports,2025-08-19 14:09:47,Elite
+FUNPLUS_PHOENIX,FunPlus Phoenix,CN,15,8,65.22,39,30,56.52,390,240,https://www.vlr.gg/team/1439/funplus-phoenix,2025-08-19 14:09:47,Strong
+TYLOO,Tyloo,CN,23,8,74.19,39,23,62.9,468,207,https://www.vlr.gg/team/2237/tyloo,2025-08-19 14:09:47,Elite
+NOVA_ESPORTS,Nova Esports,CN,25,11,69.44,48,24,66.67,480,288,https://www.vlr.gg/team/1169/nova-esports,2025-08-19 14:09:47,Strong
